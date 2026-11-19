@@ -1,0 +1,15 @@
+<svg width="29" height="28" viewBox="0 0 29 28" fill="none" xmlns="http://www.w3.org/2000/svg">
+<g clip-path="url(#clip0_389_367)">
+<path d="M14.1995 0C6.41152 0 0.0976562 6.26828 0.0976562 14C0.0976562 21.7317 6.41152 28 14.1995 28C21.9874 28 28.3013 21.7317 28.3013 14C28.3013 6.26828 21.9874 0 14.1995 0Z" fill="url(#paint0_linear_389_367)"/>
+<path d="M15.7426 12.733L21.7794 5.76636H20.3489L15.1071 11.8154L10.9205 5.76636H6.0918L12.4227 14.9136L6.0918 22.2192H7.52241L13.0579 15.8312L17.4792 22.2192H22.3079L15.7422 12.733H15.7426ZM8.03787 6.83554H10.2352L20.3495 21.1986H18.1522L8.03787 6.83554Z" fill="#03040E" stroke="black" stroke-width="0.5"/>
+</g>
+<defs>
+<linearGradient id="paint0_linear_389_367" x1="0.673241" y1="14" x2="28.3013" y2="14" gradientUnits="userSpaceOnUse">
+<stop stop-color="#CD28F2"/>
+<stop offset="1" stop-color="#F941FE"/>
+</linearGradient>
+<clipPath id="clip0_389_367">
+<rect width="28.2036" height="28" fill="white" transform="translate(0.0976562)"/>
+</clipPath>
+</defs>
+</svg>
